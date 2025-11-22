@@ -1,0 +1,35 @@
+main {
+    background-color: #16181D;
+    padding-left: 120px;
+    padding-right: 120px;
+}
+
+#apresentar {
+    text-align: center;
+    padding-top: 72px;
+    padding-bottom: 72px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    padding: 24px 0 144px;
+    max-width: 1040px;
+    margin: 0 auto;
+}
+
+.container img {
+    width: 330px; 
+    height: 280px;
+    display: block;
+    object-fit: cover; 
+    border-radius: 8px;
+}
+
+
+h2 {
+    font: var(--title-md-1);
+    color: var(--gray-100);
+    padding-top: 20px;
+}
